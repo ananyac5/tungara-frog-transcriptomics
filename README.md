@@ -160,7 +160,7 @@ Research team:
 - Hedi El Matri
 - Sakthi Priya Vijaya Basker
 
-Research conducted in collaboration with the Hofmann Lab at UT Austin.
+Research conducted in collaboration with the Hofmann Lab at UT Austin. 
 
 
 ## Limitations
