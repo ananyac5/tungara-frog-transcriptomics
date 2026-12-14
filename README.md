@@ -162,11 +162,6 @@ Research team:
 
 Research conducted in collaboration with the Hofmann Lab at UT Austin.
 
-### Individual Contributions
-
-*To be completed with a description of individual responsibilities, analyses performed, scripts developed, and contributions to the research presentation.*
-
-This repository includes collaborative research work. Authorship and contributions should be attributed appropriately.
 
 ## Limitations
 
